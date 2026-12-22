@@ -1,0 +1,177 @@
+/* Aurora Frost — light theme only. The existing dark palette is untouched. */
+:root:not([data-theme=dark]) {
+  --paper:#f8faff;
+  --panel:#ecf1fd;
+  --quiet:#e8eefc;
+  --fg:#19243c;
+  --mid:#354563;
+  --soft:#536382;
+  --line:#d8e1f2;
+  --rule:#c8d5ed;
+  --selected:#dfe7ff;
+  --green:#147856;
+  --accent:#4659c3;
+  --accent-hover:#3546aa;
+  --accent-soft:#e1e7ff;
+  --glass:linear-gradient(145deg,#ffffffde,#f6f8ffc9);
+  --shadow:0 2px 5px #354e9610,0 7px 20px #4c64a90a;
+  --frost-shadow:0 1px 0 #fff inset,0 6px 18px #415c9d0d,0 16px 48px #5168b00d;
+  background:#edf1fc;
+}
+:root:not([data-theme=dark]) body{
+  background:
+    radial-gradient(ellipse at 2% 0%,#d8e7ff 0%,transparent 52%),
+    radial-gradient(ellipse at 93% 7%,#dddafa 0%,transparent 46%),
+    radial-gradient(ellipse at 88% 91%,#d8e8ff 0%,transparent 42%),
+    linear-gradient(145deg,#f8faff 20%,#edf1fc 70%,#f1f4ff);
+  background-attachment:fixed;
+}
+:root:not([data-theme=dark]) .profile{
+  background:linear-gradient(155deg,#ffffffc9 0%,#f8faff94 58%,#eef2fc8f);
+  border-right-color:#c8d5ed;
+  box-shadow:1px 0 0 #ffffff9e, 8px 0 35px #485faa08;
+}
+:root:not([data-theme=dark]) footer{
+  background:linear-gradient(100deg,#f7f9ff96,#eaf0fd87);
+  border-top-color:var(--rule);
+}
+:root:not([data-theme=dark]) .identity p{
+  color:var(--accent-hover);
+}
+:root:not([data-theme=dark]) .portrait{
+  border-color:#a5b8ec;
+  box-shadow:0 0 0 4px #ffffffc9,0 0 0 5px #a4b9ec81,0 8px 24px #526fc529;
+}
+:root:not([data-theme=dark]) .portrait:is(:hover,:focus-visible){
+  box-shadow:0 0 0 4px white,0 0 0 5px #758ce1,0 10px 28px #526fc540;
+}
+:root:not([data-theme=dark]) .intro a{
+  color:var(--accent-hover);
+  text-decoration-color:#8799e9;
+}
+:root:not([data-theme=dark]) .intro a:hover{color:var(--accent)}
+:root:not([data-theme=dark]) .pale,
+:root:not([data-theme=dark]) .pill{
+  background:var(--glass);
+  box-shadow:var(--shadow),0 1px 0 #fff inset;
+  border-color:#c8d5ee;
+}
+:root:not([data-theme=dark]) .pale:hover,
+:root:not([data-theme=dark]) .pill:hover,
+:root:not([data-theme=dark]) #more:hover{
+  background:#f9fbff;
+  color:var(--accent-hover);
+  border-color:#8da0eb;
+  box-shadow:0 4px 15px #5368d81c;
+}
+:root:not([data-theme=dark]) .dark{
+  background:linear-gradient(125deg,#5063cf,#6654c7);
+  border-color:#4b56ba;
+  color:#fff;
+  box-shadow:0 3px 10px #4d60c92e,inset 0 1px 0 #ffffff29;
+}
+:root:not([data-theme=dark]) .dark:hover{
+  color:#fff;
+  border-color:#394aa8;
+  background:linear-gradient(125deg,#3b51bb,#5441b2);
+  box-shadow:0 5px 16px #4d60c940;
+}
+:root:not([data-theme=dark]) .tabs [aria-pressed=true],
+:root:not([data-theme=dark]) .tabs button:hover{color:var(--accent-hover)}
+:root:not([data-theme=dark]) .tabs [aria-pressed=true]:after{
+  background:linear-gradient(90deg,#4664d4,#8971df);
+  height:3px;border-radius:4px 4px 0 0;
+}
+:root:not([data-theme=dark]) .project{
+  background:#ffffff79;
+  border-color:#dce4f5;
+  box-shadow:0 1px 0 #ffffffb3 inset;
+}
+:root:not([data-theme=dark]) .project:hover{
+  background:#ffffffc9;
+  border-color:#aab9ee;
+  box-shadow:var(--shadow);
+}
+:root:not([data-theme=dark]) .project[aria-pressed=true]{
+  background:linear-gradient(115deg,#fdfdff,#e2eaff);
+  border-color:#a5b4ed;
+  box-shadow:0 0 0 1px #e2e7ff inset,0 4px 15px #5267c318;
+}
+:root:not([data-theme=dark]) .project[aria-pressed=true] strong{color:var(--accent-hover)}
+:root:not([data-theme=dark]) .selection i{background:var(--accent)}
+:root:not([data-theme=dark]) #more{background:#ffffff70}
+:root:not([data-theme=dark]) #viewer{
+  border-color:#bdcbea;
+  background:#f5f7ff;
+  box-shadow:0 0 0 4px #ffffff66,0 15px 42px #4e63aa1c,0 2px 8px #334a9620;
+}
+:root:not([data-theme=dark]) #viewer.expanded{
+  border-color:transparent;
+  background:#edf1fc;
+  box-shadow:none;
+}
+:root:not([data-theme=dark]) .bar{
+  background:linear-gradient(100deg,#f8faff,#e9eeff);
+  border-bottom-color:#ced9f0;
+}
+:root:not([data-theme=dark]) .square[aria-pressed=true]{
+  background:#ffffff;
+  color:var(--accent);
+  border-color:#b9c8ea;
+  box-shadow:var(--shadow);
+}
+:root:not([data-theme=dark]) .square:hover{color:var(--accent-hover)}
+:root:not([data-theme=dark]) #story{
+  padding:clamp(16px,1.9vw,27px);
+  border:1px solid #cfdaf0;
+  border-radius:18px;
+  background:var(--glass);
+  box-shadow:var(--frost-shadow);
+}
+:root:not([data-theme=dark]) .chips li{
+  background:linear-gradient(140deg,#f8faff,#eaf0fd);
+  border-color:#d1dcf1;
+}
+:root:not([data-theme=dark]) summary:hover,
+:root:not([data-theme=dark]) details[open] summary,
+:root:not([data-theme=dark]) .mini-contact:hover{color:var(--accent-hover)}
+:root:not([data-theme=dark]) .education-card,
+:root:not([data-theme=dark]) .certificates,
+:root:not([data-theme=dark]) #skill-groups>div{
+  background:var(--glass);
+  border-color:#d0dbf2;
+  box-shadow:var(--frost-shadow);
+}
+:root:not([data-theme=dark]) #skill-groups>div{
+  padding:16px;border:1px solid #d0dbf2;border-radius:13px;
+}
+:root:not([data-theme=dark]) .education-card:is(:hover,:focus-visible,:active){
+  border-color:#a2b4ee;
+  box-shadow:0 4px 18px #5468b41f;
+}
+:root:not([data-theme=dark]) .institution-name:hover,
+:root:not([data-theme=dark]) a.certificate:is(:hover,:focus-visible,:active) strong{color:var(--accent-hover)}
+:root:not([data-theme=dark]) #palette{
+  background:#f6f8fff5;
+  border-color:#c4d1ed;
+  box-shadow:0 30px 90px #14264e40,0 1px 0 white inset;
+}
+:root:not([data-theme=dark]) dialog::backdrop{background:#34467154}
+:root:not([data-theme=dark]) :focus-visible{outline-color:#5368d8}
+@media (max-width:900px){
+  :root:not([data-theme=dark]) .side-content{
+    background:linear-gradient(135deg,#ffffffb3,#f1f4fd87);
+    border-bottom-color:#cbd7ef;
+  }
+  :root:not([data-theme=dark]) .profile{box-shadow:none}
+}
+@media (max-width:580px){
+  :root:not([data-theme=dark]) #story{padding:16px;border-radius:14px}
+  :root:not([data-theme=dark]) #story .story-head{gap:11px}
+}
+@media (hover:hover) and (prefers-reduced-motion:no-preference){
+  :root:not([data-theme=dark]) .project,
+  :root:not([data-theme=dark]) .education-card{transition:background .24s,border-color .24s,box-shadow .24s,transform .24s}
+  :root:not([data-theme=dark]) .project:hover,
+  :root:not([data-theme=dark]) .education-card:hover{transform:translateY(-2px)}
+}

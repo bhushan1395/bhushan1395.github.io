@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+ <symbol id="brand" viewBox="0 0 70 40">
+  <g transform="translate(8,3) skewX(-10)" fill-rule="evenodd">
+   <path fill="#467fff" transform="translate(10)" d="M20 0h17Q49 0 49 9q0 5-5 7 6 2 6 8 0 10-12 10H20V0zm9 7v6h8q4 0 4-3t-4-3zm0 13v7h8q5 0 5-3.5T37 20Z"/>
+   <path fill="currentColor" stroke="var(--bg, #070a12)" stroke-width="3" paint-order="stroke" d="M0 0h17Q29 0 29 9q0 5-5 7 6 2 6 8 0 10-12 10H0V0zm9 7v6h8q4 0 4-3t-4-3zm0 13v7h8q5 0 5-3.5T17 20Z"/>
+  </g>
+ </symbol>
+ <symbol id="download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></symbol>
+ <symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/></symbol>
+ <symbol id="moon" viewBox="0 0 24 24"><path d="M20.95 13.1A9 9 0 1 1 10.9 3.05 7 7 0 0 0 20.95 13.1Z"/></symbol>
+ <symbol id="menu" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></symbol>
+ <symbol id="x" viewBox="0 0 24 24"><path d="M6 6l12 12M6 18 18 6"/></symbol>
+ <symbol id="grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.4"/><rect x="14" y="3" width="7" height="7" rx="1.4"/><rect x="3" y="14" width="7" height="7" rx="1.4"/><rect x="14" y="14" width="7" height="7" rx="1.4"/></symbol>
+ <symbol id="mail" viewBox="0 0 24 24"><rect x="2" y="4.5" width="20" height="15" rx="2.5"/><path d="m3 6.5 8 6a1.7 1.7 0 0 0 2 0l8-6"/></symbol>
+ <symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12s-8-7-8-12a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.8"/></symbol>
+ <symbol id="github" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 .7a11.6 11.6 0 0 0-3.67 22.6c.58.1.8-.25.8-.56v-2.06c-3.23.7-3.91-1.37-3.91-1.37-.53-1.35-1.3-1.7-1.3-1.7-1.05-.73.08-.71.08-.71 1.17.08 1.79 1.2 1.79 1.2 1.04 1.78 2.72 1.27 3.38.97.1-.75.41-1.27.74-1.56-2.57-.29-5.28-1.29-5.28-5.73 0-1.27.45-2.31 1.2-3.12-.12-.3-.52-1.48.12-3.08 0 0 .98-.31 3.2 1.2a11.2 11.2 0 0 1 5.8 0c2.2-1.51 3.18-1.2 3.18-1.2.64 1.6.24 2.78.12 3.08.75.81 1.2 1.85 1.2 3.12 0 4.45-2.71 5.44-5.3 5.72.42.36.79 1.07.79 2.15v3.09c0 .31.21.67.8.56A11.6 11.6 0 0 0 12 .7Z"/></symbol>
+ <symbol id="linkedin" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M3.23 1.2h17.54a2 2 0 0 1 2.03 2.03v17.54a2 2 0 0 1-2.03 2.03H3.23A2 2 0 0 1 1.2 20.77V3.23A2 2 0 0 1 3.23 1.2ZM4.44 9.26h3.21v10.32H4.44zM6 4.1a1.87 1.87 0 1 0 .1 3.74A1.87 1.87 0 1 0 6 4.1Zm3.9 5.16v10.32h3.2v-5.1c0-1.35.25-2.65 1.93-2.65 1.65 0 1.67 1.54 1.67 2.74v5.01h3.2v-5.65c0-2.77-.6-4.93-3.85-4.93-1.56 0-2.61.85-3.05 1.66V9.26Z"/></symbol>
+ <symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2.5"/><path d="M16 5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2"/></symbol>
+ <symbol id="check" viewBox="0 0 24 24"><path d="m4 13 5 5L20 6"/></symbol>
+ <symbol id="terminal" viewBox="0 0 24 24"><path d="m4 5 7 7-7 7m9-1h7" stroke-width="2.6"/></symbol>
+ <symbol id="code" viewBox="0 0 24 24"><path d="m7 7-5 5 5 5M17 7l5 5-5 5M14 3l-4 18"/></symbol>
+ <symbol id="school" viewBox="0 0 24 24"><path d="m1 9 11-5 11 5-11 5zM5 11v6q7 5 14 0v-6m3-1v7"/></symbol>
+ <symbol id="layers" viewBox="0 0 24 24"><path d="m2 7 10-5 10 5-10 5zM2 12l10 5 10-5M2 17l10 5 10-5"/></symbol>
+ <symbol id="pulse" viewBox="0 0 24 24"><path d="M1 12h5l3-9 6 18 3-9h5"/></symbol>
+ <symbol id="play" viewBox="0 0 24 24"><path d="m7 4 13 8-13 8Z" fill="currentColor"/></symbol>
+ <symbol id="pause" viewBox="0 0 24 24"><path d="M8 5v14M16 5v14" stroke-width="4"/></symbol>
+ <symbol id="globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.5" ry="10"/><path d="M2 12h20"/></symbol>
+ <symbol id="react" viewBox="0 0 100 100"><g fill="none" stroke="#54d9ff" stroke-width="4.5"><ellipse cx="50" cy="50" rx="47" ry="18.4"/><ellipse cx="50" cy="50" rx="47" ry="18.4" transform="rotate(60 50 50)"/><ellipse cx="50" cy="50" rx="47" ry="18.4" transform="rotate(-60 50 50)"/></g><circle fill="#54d9ff" cx="50" cy="50" r="9"/></symbol>
+ <symbol id="python" viewBox="0 0 100 100">
+ <defs><linearGradient id="pb" x2="75%" y2="95%"><stop stop-color="#72c6ff"/><stop offset="1" stop-color="#2866a3"/></linearGradient><linearGradient id="py" x2="60%" y2="100%"><stop stop-color="#ffe878"/><stop offset="1" stop-color="#ffcd33"/></linearGradient></defs>
+ <path fill="url(#pb)" fill-rule="evenodd" d="M49 1Q27 1 27 11v11h23v3H17Q1 25 1 49t15 24h8V60q0-14 14-14h23q12 0 12-12V13Q73 1 49 1ZM39 9a4.1 4.1 0 1 1 0 8.2A4.1 4.1 0 0 1 39 9Z"/>
+ <path fill="url(#py)" fill-rule="evenodd" transform="rotate(180 50 50)" d="M49 1Q27 1 27 11v11h23v3H17Q1 25 1 49t15 24h8V60q0-14 14-14h23q12 0 12-12V13Q73 1 49 1ZM39 9a4.1 4.1 0 1 1 0 8.2A4.1 4.1 0 0 1 39 9Z"/>
+ </symbol>
+ <symbol id="typescript" viewBox="0 0 32 32"><rect x="1" y="1" width="30" height="30" rx="3" fill="#3178c6"/><path fill="#fff" d="M6.5 15h11v2.5h-4v11h-3v-11h-4zM28 16v3q-3-2.6-5.4-1.4-1.9 1.3.9 2.6l2.4 1q4.4 1.9 2.6 5.4-2 3.5-9.4 1.5v-3.3q3.1 2.3 5.8 1.3 2.1-1.2-.5-2.5l-2.6-1.2q-4-1.8-2.6-5.2 1.8-3.8 8.8-1.2Z"/></symbol>
+ <symbol id="fastapi" viewBox="0 0 32 32"><circle fill="#06b7a3" cx="16" cy="16" r="15.6"/><path fill="#fff" d="m18.5 4-10 13.5h6.9L13.5 28 24 13.8h-7.1z"/></symbol>
+ <symbol id="mongo" viewBox="0 0 32 32"><path fill="#31b954" d="M16 0c1 5 8.8 8.4 8.8 16 0 6.4-4.7 11-8 13.3l.3 2.4h-2L15 29C4 21.5 5.1 12.2 14 3.7Z"/><path fill="#5ad376" d="M16 1v27C5.5 21.2 5.8 12.5 14.2 3.5Z"/><path fill="#b9ecad" d="M16 8 15 29l.3 3h1.9l-.5-3Z"/></symbol>
+ <symbol id="docker" viewBox="0 0 42 32"><path fill="#1d9bf5" d="M1 15h27q2 0 4-1-2-3-1-7 4 .5 6 5 3-1 5 .5-1 4-7 4.5Q31 30 15 30 1 30 1 15ZM4 10h4v4H4zm5 0h4v4H9zm5 0h4v4h-4zm5 0h4v4h-4zm5 0h4v4h-4zM9 5h4v4H9zm5 0h4v4h-4zm5 0h4v4h-4zm0-5h4v4h-4Z"/></symbol>
+ <symbol id="git" viewBox="0 0 32 32"><rect x="4" y="4" width="24" height="24" rx="2.7" fill="#f45838" transform="rotate(-45 16 16)"/><path d="m11 5 12 12M16 10v13" fill="none" stroke="white" stroke-width="2"/><g fill="white"><circle cx="16" cy="10" r="2.5"/><circle cx="23" cy="17" r="2.5"/><circle cx="16" cy="23" r="2.5"/></g></symbol>
+<symbol id="monitor" viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2.5"/><path d="M12 17v4m-4 0h8"/></symbol>
+<symbol id="tablet" viewBox="0 0 24 24"><rect x="4" y="2" width="16" height="20" rx="2.5"/><path d="M11 19h2"/></symbol>
+<symbol id="mobile" viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="2"/><path d="M11 19h2"/></symbol>
+<symbol id="file" viewBox="0 0 24 24"><path d="M6 2h8l5 5v13q0 2-2 2H6q-2 0-2-2V4q0-2 2-2Zm7 0v6h6M8 12h7m-7 4h5"/></symbol>
+<symbol id="search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 5 5"/></symbol>
+<symbol id="refresh" viewBox="0 0 24 24"><path d="M20.2 9A8.6 8.6 0 1 0 20 16M21 4v6h-6"/></symbol>
+<symbol id="expand" viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></symbol>
+<symbol id="shrink" viewBox="0 0 24 24"><path d="M9 3v6H3m12-6v6h6m0 6h-6v6m-6 0v-6H3"/></symbol>
+<symbol id="clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M12 6v6l4 2"/></symbol>
+<symbol id="cursor" viewBox="0 0 24 24"><path d="m8.5 8.5 13 4.6-6 2.4-2.4 6zM7 2v2M2 7h2m-1 5 1-1m7-7 1-1M3 3l1 1"/></symbol>
+<symbol id="plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+<symbol id="minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
+<symbol id="leaf" viewBox="0 0 24 24"><path d="M6 18C-1 4 15 6 21 2c1 14-4 18-13 17M3 22l12-12"/></symbol>
+<symbol id="sprout" viewBox="0 0 32 32"><g fill="currentColor" stroke="none"><path d="M14 25C10 9 20 5 31 3c-1 14-5 22-15 22l10-15Q17 19 14 25Z"/><path d="M11.5 24Q2 24 1 10q8 0 11.5 5.6L12 20l-7-6z"/></g></symbol>
+<symbol id="spark" viewBox="0 0 24 24"><path d="m10 4 1.5 6.5L18 13l-6.5 1.6L10 21l-2.1-6.4L2 13l5.9-2.5ZM19 2v6m-3-3h6"/></symbol>
+<symbol id="bookmark" viewBox="0 0 24 24"><path d="M5 5q0-2 2-2h10q2 0 2 2v16l-7-4.5L5 21Z"/></symbol>
+<symbol id="cloud" viewBox="0 0 24 24"><path d="M6 19a5 5 0 0 1 0-10 6.5 6.5 0 0 1 13 1 4.5 4.5 0 1 1 0 9Z"/></symbol>
+<symbol id="fan" viewBox="0 0 24 24"><path d="M10 10C6 6 12 0 16 3c3 3-2 4-2 7m0 0c4-4 10 2 7 6-3 3-4-2-7-2m0 0c4 4-2 10-6 7-3-3 2-4 2-7m0 0c-4 4-10-2-7-6 3-3 4 2 7 2"/><circle cx="12" cy="12" r="2.5"/></symbol>
+<symbol id="pill" viewBox="0 0 24 24"><path d="m9 21 12-12a5 5 0 0 0-7-7L2 14a5 5 0 0 0 7 7ZM8 8l7 7"/></symbol>
+<symbol id="scan" viewBox="0 0 24 24"><path d="M2 8V4h6m8 0h6v4m0 8v4h-6M8 20H2v-4M2 12h20"/></symbol>
+<symbol id="person" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21v-2q0-4 8-4t8 4v2"/></symbol>
+<symbol id="js" viewBox="0 0 24 24"><rect x="1" y="1" width="22" height="22" rx="3" fill="#f7d43c" stroke="none"/><path d="M11 10v7.5a2.1 2.1 0 0 1-4 1m12-7q-1-2-3-1c-2 1-1 3 1 4 4 1 3 5 .3 5q-2 0-3-1.5" stroke="#292627" stroke-width="1.8"/></symbol>
+<symbol id="vite" viewBox="0 0 24 24"><path fill="#8459fc" stroke="none" d="m1 4 11 19L23 4 12 6Z"/><path fill="#ffd63d" stroke="none" d="M9 2 17 1l-3 7 3-1-6 12 1-8-4 1z"/></symbol>
+<symbol id="vercel" viewBox="0 0 24 24"><path fill="currentColor" d="M12 3 23 21H1Z" stroke="none"/></symbol>
+</svg>
